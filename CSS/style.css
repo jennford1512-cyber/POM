@@ -17,7 +17,7 @@ p {
   color: black;
   font-family: Oooh Baby;
   font-size: 1.5rem;
-  font-style: bold;
+  font-weight: bold;
 }
 h1 {
   color: teal;
@@ -41,11 +41,12 @@ nav a {
 nav ul {
   display: flex;
   flex-flow: row wrap;
+  justify-content: center;
   gap: 1rem;
   font-family: Arial;
   list-style-type: none;
   margin: 0;
-  padding: 5;
+  padding: 0;
 }
 
 img {
@@ -56,16 +57,22 @@ img {
   grid-template-columns: 1fr;
   gap: 2rem;
 }
-header {
+nav {
   display: flex;
   flex-flow: row wrap;
-  justify-content: space-between;
+  justify-content: center;
+  align-items: center;
 }
-@media (min-width: 750px) {
+
+@media (min-width: 835px) {
+  nav {
+    justify-content: space-between;
+  }
   .parent {
     grid-template-columns: 1fr 1fr;
     gap: 2rem;
   }
+
   .basic-info {
     grid-column: 1 / 3;
   }
